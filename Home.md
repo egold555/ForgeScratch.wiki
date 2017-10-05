@@ -1,6 +1,6 @@
-# ScratchForge Block Wiki
+# ScratchForge Block Wiki TEST
 
-ScratchForge has a large number of blocks.  They are divided into the following categories:
+ScratchForge has a large number of blocks. They are divided into the following categories:
 
   * [Blocks](Blocks)
   * [Items](Items)
