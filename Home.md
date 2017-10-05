@@ -1,4 +1,4 @@
-# ScratchForge Block Wiki TEST
+# ScratchForge Block Wiki
 
 ScratchForge has a large number of blocks. They are divided into the following categories:
 
