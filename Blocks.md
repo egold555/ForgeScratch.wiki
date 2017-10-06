@@ -4,6 +4,7 @@ The **Block** category holds elements that help you create different blocks in M
 ## Blocks
 
 ####Generic Minecraft Block
+<br>
 ![](blocks-generic.png)
 <br>
 This is a generic block in minecraft. (Stone, Dirt, etc) 
