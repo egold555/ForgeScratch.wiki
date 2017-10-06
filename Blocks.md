@@ -1,7 +1,7 @@
 # ScratchForge Block Wiki ► Blocks
 The **Block** category holds elements that help you create different blocks in Minecraft. It also has **actions** that determine what code gets run when the action occurres.
 
-##Blocks
+## Blocks
 
 ####Generic Minecraft Block
 ![](blocks-generic.png)<br>
@@ -96,7 +96,7 @@ The on block destoryed by eplosion element determines what code is run when the 
 <br>
 
 ####On Block Walkthrough
-![](blocks-options-walkthrough.png)<br>
+![](blocks-options-through.png)<br>
 The on block walkthrough element determines what code is run when the player walks through the block.
 
 <br>
