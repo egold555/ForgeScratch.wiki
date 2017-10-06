@@ -1,6 +1,6 @@
-# ScratchForge Block Wiki
+# ScratchForge Wiki
 
-ScratchForge has a large number of blocks. They are divided into the following categories:
+ScratchForge has a large number of elements. They are divided into the following categories:
 
   * [Blocks](Blocks)
   * [Items](Items)
@@ -11,3 +11,4 @@ ScratchForge has a large number of blocks. They are divided into the following c
   * [World Actions](Actions---World)
   * [Developer Actions](Actions---Developer)
   * [Variables](Variables)
+  * [Graphical Interface](Gui)

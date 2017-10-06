@@ -1,4 +1,4 @@
-# ScratchForge Block Wiki ► Blocks
+# ScratchForge Wiki ► Blocks
 The **Block** category holds elements that help you create different blocks in Minecraft. It also has **actions** that determine what code gets run when the action occurres.
 
 ## Blocks
