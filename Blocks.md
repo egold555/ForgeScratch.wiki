@@ -3,7 +3,7 @@ The **Block** category holds elements that help you create different blocks in M
 
 ## Blocks
 
-####Generic Minecraft Block
+#### Generic Minecraft Block
 <br>
 ![](blocks-generic.png)
 <br>
