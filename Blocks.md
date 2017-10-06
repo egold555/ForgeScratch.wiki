@@ -16,7 +16,7 @@ This is a generic block in minecraft. (Stone, Dirt, etc)<br>
 
 <br>
 
-####Minecraft Plant Block
+#### Minecraft Plant Block
 ![](blocks-plant.png)<br>
 This is a growable plant block (Sugar Cane, Cactus) <br>
 
@@ -32,7 +32,7 @@ This is a growable plant block (Sugar Cane, Cactus) <br>
 
 <br>
 
-####Minecraft Flower Block
+#### Minecraft Flower Block
 ![](blocks-flower.png)<br>
 This is a non-growable, but decorative flower <br>
 
@@ -45,68 +45,68 @@ This is a non-growable, but decorative flower <br>
 
 <br>
 
-##Block Options
+## Block Options
 
-####Amount Dropped
+#### Amount Dropped
 ![](blocks-options-amount.png)<br>
 The amout dropped element determines how many blocks are droppd when the player breaks the block.
 
 <br>
 
-####Light Opacity
+#### Light Opacity
 ![](blocks-options-opacity.png)<br>
 The light opacity element determines how much light is passed through the block. (Glass is 15)
 
 <br>
 
-####Light Value
+#### Light Value
 ![](blocks-options-light.png)<br>
 The light element determines how much light the block emits (Glowstone is 15).
 
 <br>
 
-####On Right Click
+#### On Right Click
 ![](blocks-options-rightclick.png)<br>
 The on right click element determines what code is run when the player right clicks on the block.
 
 <br>
 
-####On Left Click
+#### On Left Click
 ![](blocks-options-leftclick.png)<br>
 The on left click element determines what code is run when the player left clicks on the block.
 
 <br>
 
-####On Block Placed
+#### On Block Placed
 ![](blocks-options-placed.png)<br>
 The on block placed element determines what code is run when the player places the block.
 
 <br>
 
-####On Block Mined
+#### On Block Mined
 ![](blocks-options-mined.png)<br>
 The on block mined element determines what code is run when the player breakes the block.
 
 <br>
 
-####On Block Destroyed By Explosion
+#### On Block Destroyed By Explosion
 ![](blocks-options-explosion.png)<br>
 The on block destoryed by eplosion element determines what code is run when the block gets exploded by an explosion on the world.
 
 <br>
 
-####On Block Walkthrough
+#### On Block Walkthrough
 ![](blocks-options-through.png)<br>
 The on block walkthrough element determines what code is run when the player walks through the block.
 
 <br>
 
-####Render Block Like Glass
+#### Render Block Like Glass
 ![](blocks-options-glass.png)<br>
 The render block like glass element makes the block render transparency correctly.
 
 <br>
 
-####Amount Of XP To Drop
+#### Amount Of XP To Drop
 ![](blocks-options-xp.png)<br>
 The amount of xp to drop element determines how much experience points the block drops when mined (Like ores).
