@@ -4,7 +4,7 @@ The **Mobs** category holds elements that help you create different mobs in Mine
 ## Mobs
 
 #### Generic Minecraft Mob
-![](mobs-generic.png)<br>
+![](img/mobs/generic.png)<br>
 This is a generic mob in minecraft.<br>
 
 | Object                    | Description                                                             |
@@ -20,13 +20,13 @@ This is a generic mob in minecraft.<br>
 ## Mob Options
 
 #### Scale Model
-![](mobs-scalemodel.png)<br>
+![](img/mobs/scalemodel.png)<br>
 The amount to scale the model in any direction
 
 <br>
 
 #### Translate Model
-![](mobs-translatemodel.png)<br>
+![](img/mobs/translatemodel.png)<br>
 The amount to translate the model from its center point
 
 <br>

@@ -10,6 +10,7 @@ ScratchForge has a large number of elements. They are divided into the following
   * [Entity Actions](Actions---Entity)
   * [World Actions](Actions---World)
   * [Developer Actions](Actions---Developer)
+  * [Recipes](Recipes)
   * [Variables](Variables)
   * [Events](Events)
   * [Graphical Interface](Gui)

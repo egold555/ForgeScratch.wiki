@@ -4,7 +4,11 @@ The **Commands** category holds elements that help you create different commands
 ## Commands
 
 #### Generic Command
-![](commands-generic.png)<br>
-The generic command fires when the player runs that command. On Command determines what code is run when the player right clicks on the block.
+![](img/commands/generic.png)<br>
+The generic command fires when the player runs the command you defined command.
+
+| Object              | Description                                                    |
+|---------------------|----------------------------------------------------------------|
+| Name                | The name that will be turned into the command                  |
 
 <br>
