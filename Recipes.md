@@ -24,11 +24,18 @@ Shaped crafting is a crafting recipe, that will only work if it is in the correc
 ![](img/recipes/crafting-shapeless.png)<br>
 Shapeless crafting is a crafting recipe, that will work no matter what the shape is. If you want to have a blank spot in the crafting table, do not plug any element into that slot<br>
 
-| Object        | Description                                     |
-|---------------|-------------------------------------------------|
-| Material 1-9  | The materials to make the craft successful      |
-| Result        | Resulting item or block                         |
+| Object       | Description                                     |
+|--------------|-------------------------------------------------|
+| Material 1-9 | The materials to make the craft successful      |
+| Result       | Resulting item or block                         |
 
 ## Smelting
 
 #### Generic Furnace Recipe
+![](img/recipes/furnace-generic.png)<br>
+THis smelting recipe, is like all other smelting recipe, you smelt the input, and you get the output and some XP.<br>
+
+| Object | Description               |
+|--------|---------------------------|
+| Input  | The input of the furnace  |
+| Output | The output of the furnace |
